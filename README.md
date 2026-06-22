@@ -1,4 +1,4 @@
-# UAS Kecerdasan Buatan - Breast Cancer Classification using MLP
+# Tugas 2 Sistem Cerdas - Breast Cancer Classification using MLP
 
 ## Deskripsi
 Proyek ini merupakan implementasi algoritma Multi Layer Perceptron (MLPClassifier) untuk melakukan klasifikasi pada Breast Cancer Wisconsin Diagnostic Dataset.
