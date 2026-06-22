@@ -1,7 +1,7 @@
-# Tugas 2 Sistem Cerdas - Breast Cancer Classification using MLP
+# Breast Cancer Classification using MLP
 
 ## Deskripsi
-Proyek ini merupakan implementasi algoritma Multi Layer Perceptron (MLPClassifier) untuk melakukan klasifikasi pada Breast Cancer Wisconsin Diagnostic Dataset.
+Implementasi algoritma Multi Layer Perceptron (MLPClassifier) untuk klasifikasi Breast Cancer Wisconsin Diagnostic Dataset menggunakan Python dan Scikit-Learn.
 
 ## Dataset
 Breast Cancer Wisconsin Diagnostic Dataset (WDBC)
@@ -13,12 +13,18 @@ Breast Cancer Wisconsin Diagnostic Dataset (WDBC)
 ## Evaluasi
 - Classification Report
 - Confusion Matrix
-- Heatmap Visualization
+- Heatmap Confusion Matrix
 
 ## Tools
 - Python
-- Scikit-Learn
 - Pandas
+- Scikit-Learn
 - Matplotlib
 - Seaborn
 - Kaggle Notebook
+
+## Repository
+Proyek ini dibuat untuk memenuhi tugas/UAS mata kuliah Kecerdasan Buatan.
+
+## Kaggle Notebook
+https://www.kaggle.com/code/nazwaap/breast-cancer-wisconsin-diagnostic
